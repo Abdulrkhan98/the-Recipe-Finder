@@ -48,8 +48,8 @@ const Home = () => {
 
   return (
     <>
-      <div className='flex flex-col items-center justify-center   bg-[url(backimg.jpg)] bg-center bg-cover  text-center h-[750px] gap-8'>
-        <h1 className=' font-bold text-amber-100 font-playfair   text-5xl md:text-6xl'>
+      <div className='bg-[url(backimg.jpg)] bg-center bg-cover flex flex-col items-center justify-center text-center h-[750px] gap-8'>
+        <h1 className='text-5xl md:text-6xl font-bold text-amber-100 font-playfair'>
           Welcome to <span className='text-amber-500'>Recipe Finder</span>
         </h1>
         <p className='text-xl md:text-2xl text-amber-100'>
@@ -102,7 +102,7 @@ const Home = () => {
                     {item.strCategory}
                   </h3>
                   <p className="text-amber-800 text-sm mt-2 px-5">
-                    {item.strCategoryDescription.slice(0, 20)}...
+                    {item.strCategoryDescription.slice(0, 120)}...
                   </p>
                   <button className='bg-amber-200 flex items-center w-40 ml-5 justify-center text-amber-700 rounded-full gap-3.5 py-1.5 opacity-0 group-hover:opacity-100'>
                     View Recipe <FaArrowRightLong />
