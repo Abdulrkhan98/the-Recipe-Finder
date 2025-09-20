@@ -48,7 +48,7 @@ const Home = () => {
 
   return (
     <>
-      <div className='bg-[url(backimg.jpg)] bg-center bg-cover flex flex-col items-center justify-center text-center h-[750px] gap-8'>
+      <div className='bg-[url(/backimg.jpg)] bg-center bg-cover flex flex-col items-center justify-center text-center h-[750px] gap-8'>
         <h1 className='text-5xl md:text-6xl font-bold text-amber-100 font-playfair'>
           Welcome to <span className='text-amber-500'>Recipe Finder</span>
         </h1>
